@@ -3,9 +3,6 @@ All "Endorsed" modpacks are ones that are verified in terms of quality.
 
 ## Endorsed Modpacks
 - [Console-idated](https://modrinth.com/modpack/console-idated) by S_N00B (Has LEM compatibility)
-- [Legacy Reborn](https://modrinth.com/modpack/legacy-reborn) by Permdog99
-- [Legacy Remade](https://modrinth.com/modpack/legacy-remade) by Permdog99
-- [Minecraft: Console Edition](https://modrinth.com/modpack/consoleedition) by omoso and ViolaFlower Modding
 - [Project4J](https://modrinth.com/modpack/project-4j) by Cixon
 - [William's Console: Revisited](https://modrinth.com/modpack/williams-console-revisited) by ContraryBaton60, omoso and Violaflower Modding
 
