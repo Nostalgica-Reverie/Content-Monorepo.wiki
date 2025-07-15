@@ -92,7 +92,8 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
 - /`Mod Crafting Tabs`, `Display Vanilla Tabs`, `Search Creative Tab`, `Operator Items Tab` - toggle these based on preference, or disable all to match LCE. These tabs are accessed by pressing `Shift + L/R Arrow` or `Right Analog Stick` on controller
 
 ### In-Game Settings
-- /`HUD Load Delay` - on LCE, the HUD elements took a brief second to load, and is presumably based on frame rate according to WinDurango. Set this to 200% to generally match LCE
+- /`HUD Load Delay` - set this to 200% to generally match LCE
+  - On LCE, the HUD elements took a brief second to load, but is presumably based on frame rate based on testing in XB1 Edition on [WinDurango](https://github.com/WinDurango/WinDurango)
 - //`Autosave Countdown` - this toggles the `Autosaving in _...` message seen on "old-gen" versions of LCE. Disable to match current-gen
 
 ### Chat Settings
