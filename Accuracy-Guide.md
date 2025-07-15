@@ -46,7 +46,7 @@ Note: `Legacy Sword Blocking` and `Squared View Distance` can be changed in-game
 
 ### User Interface Settings
 - /`Lock Control Type Change` - displays the assets (Control Icons and Title if applicable) from the selected Control Type applied at all times, instead of when on controller only
-- /`Control Type` - changes what edition of the game you'd like to be reflected in the interface. The aforementioned `Lock Control Type Change` will reflect these even when using keyboard & mouse input
+- /`Control Type` - changes what edition of the game you'd like to be reflected in the interface. The aforementioned `Lock Control Type Change` will reflect these even when using keyboard & mouse input. If the keyboard and mouse tooltips look distorted, see [Global Resource Packs](#global-resource-packs)
 - /`Cursor Mode` - changes the behavior of the mouse cursor in the interface. `Auto` should be ideal, but you can also set it to `Never` to have a more controller-exclusive experience.
 
 ### Accessibility Settings
@@ -77,6 +77,7 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
 ### Global Resource Packs
 
 - `Shift + Left Click`, or press `X` on keyboard/Xbox, to bring up the Global Resource Packs menu. These packs apply on top of Resource Albums, unless the pack is applied within them
+- Disable `1080p-kbm-tooltips.zip` if the keyboard and mouse control icons look distorted/unreadable
 
 ### Resource Albums (known as `Texture Packs` on Re-Console)
 
