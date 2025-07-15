@@ -4,7 +4,6 @@ All "Endorsed" modpacks are ones that are verified in terms of quality.
 ## Endorsed Modpacks
 - [Console-idated](https://modrinth.com/modpack/console-idated) by S_N00B (Has LEM compatibility)
 - [Project4J](https://modrinth.com/modpack/project-4j) by Cixon
-- [William's Console: Revisited](https://modrinth.com/modpack/williams-console-revisited) by ContraryBaton60, omoso and Violaflower Modding
 
 ## Other Alternatives
 - [Better Adventures++ LCE](https://modrinth.com/modpack/better-adventures++-lce) by FluffyPuppyKasey
