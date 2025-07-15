@@ -96,6 +96,6 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
 - //`Autosave Countdown` - this toggles the `Autosaving in _...` message seen on "old-gen" versions of LCE. Disable to match current-gen
 
 ### Chat Settings
-- /`Reduced Debug Info` - disable if you'd like to use in-game tools (e.g. maps) and methods ~~(looking at the sun to determine direction)~~ to check certain information instead of using the F3 menu, as you would in LCE
+- /`Reduced Debug Info` - disable if you'd like to use in-game tools and methods (e.g. maps, ~~looking at the sun to determine direction~~) to check certain information instead of using the F3 menu, as you would in LCE
 - +`Line Spacing` - set this to 100% to match LCE
 - +`Unfocused Height` - set this to 180px to match LCE
