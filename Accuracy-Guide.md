@@ -6,10 +6,20 @@ By default, Re-Console is configured to deliver an experience that is optimized 
 - [Enabling Manual Saving](#enabling-manual-saving)
 - [Key](#key)
 - [The "Legacy4J Settings" screen](#the-legacy4j-settings-screen)
+  - [Advanced Options: User Interface](#advanced-options-user-interface)
 - [Game Options](#game-options)
+  - [In-Game Settings](#in-game-settings)
+  - [User Interface Settings](#user-interface-settings)
+  - [Accessibility Settings](#accessibility-settings)
+  - [Save Settings](#save-settings)
 - [Audio](#audio)
 - [Graphics](#graphics)
+  - [Video Settings](#video-settings)
+  - [Global Resource Packs](#global-resource-packs)
+  - [Resource Albums (known as `Texture Packs` on Re-Console)](#resource-albums-known-as-texture-packs-on-re-console)
 - [User Interface](#user-interface)
+  - [In-Game Settings](#in-game-settings-1)
+  - [Chat Settings](#chat-settings)
 
 ## Enabling Manual Saving
 Re-Console disables Legacy4J's `Save Cache` option by default to improve performance and mod compatibility. To enable manual saving, see [Save Settings](#save-settings)
@@ -22,6 +32,7 @@ Re-Console disables Legacy4J's `Save Cache` option by default to improve perform
 ## The "Legacy4J Settings" screen
 If at any point, you are lost in finding any of the options mentioned on this page, you can enter the `Legacy4J Settings` screen (bound to `Y` by default) and either use the search bar or scroll through the settings sections as you would outside of this screen.
 
+### Advanced Options: User Interface
 - /`Advanced Options Mode` - set this to Default to reduce the amount of options seen per-screen to sort of match LCE, while adding a `Show Advanced Options` button (`O` on keyboard, `Y` on Xbox). Setting this to Hide does the same thing, but without adding `Show Advanced Options`. Merge is Re-Console's default setting as of 2.6.0.
 
 ## Game Options
@@ -63,11 +74,11 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
 - //`Display Held Item Lighting` - this was a PS4 Edition exclusive feature that lights up the viewmodel when a light source is held, which may not be preferred in some cases
 - /`Legacy Item Pickup` - the implementation of this (the variable speed of picking up items) doesn't entirely match LCE, as the item floats to where the player *used* to be, rather than where the player *is*, and may be perceived as a bug. May be changed in a future Legacy4J update.
 
-#### Global Resource Packs
+### Global Resource Packs
 
 - `Shift + Left Click`, or press `X` on keyboard/Xbox, to bring up the Global Resource Packs menu. These packs apply on top of Resource Albums, unless the pack is applied within them
 
-#### Resource Albums (known as `Texture Packs` on Re-Console)
+### Resource Albums (known as `Texture Packs` on Re-Console)
 
 - Resource Albums are basically different "folders" or "albums" of resource packs that can be applied at once
 - By default, Re-Console ships with Resource Albums that reflect the Texture Packs shipped on LCE
