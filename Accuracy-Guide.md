@@ -26,7 +26,7 @@ Re-Console disables Legacy4J's `Save Cache` option by default to improve perform
 
 ## Key
 - / - entirely optional/based on preference
-- // - options different based on targeted version
+- // - options different based on edition
 - `+` - enable
 
 ## The "Legacy4J Settings" screen
