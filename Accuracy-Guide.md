@@ -81,7 +81,7 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
 ### Resource Albums (known as `Texture Packs` on Re-Console)
 
 - Resource Albums are basically different "folders" or "albums" of resource packs that can be applied at once
-- By default, Re-Console ships with Resource Albums that reflect the Texture Packs shipped on LCE
+- By default, Re-Console ships with Resource Albums that reflect the Texture Packs shipped on LCE, as well as some other cool resource pack setups
 - Similarly to Global Resource Packs, you can `Shift + Left Click` or press `X` on keyboard/Xbox to change what resource packs should be applied when activating the album
 - Press `O` on keyboard/`Y` on Xbox to add an album, change it's name and description, or remove it entirely. Note that removing an album shipped by the current version of Re-Console will cause it to repopulate on next launch
 
