@@ -22,7 +22,7 @@ Re-Console disables Legacy4J's `Save Cache` option by default to improve perform
 ## The "Legacy4J Settings" screen
 If at any point, you are lost in finding any of the options mentioned on this page, you can enter the `Legacy4J Settings` screen (bound to `Y` by default) and either use the search bar or scroll through the settings sections as you would outside of this screen.
 
-- /`Advanced Options Mode` - set this to Default to reduce the amount of options seen per-screen to sort of match LCE, while adding a `Show Advanced Options` button (`O` on keyboard, `Y` on Xbox). Setting this to Hide does the same thing, but without adding `Show Advanced Options`
+- /`Advanced Options Mode` - set this to Default to reduce the amount of options seen per-screen to sort of match LCE, while adding a `Show Advanced Options` button (`O` on keyboard, `Y` on Xbox). Setting this to Hide does the same thing, but without adding `Show Advanced Options`. Merge is Re-Console's default setting as of 2.6.0.
 
 ## Game Options
 
