@@ -70,7 +70,8 @@ If you'd like to be on the safe side when enabling this, you can opt to disable 
     * 10 Chunks to match "old-gen" home-console versions
     * 5 Chunks to match PS Vita Edition
 - //`Simulation Distance` - set to minimum to match "old-gen" editions, otherwise leave at default 8 chunks
-- +`Fast Leaves When Blocked`+`Fast Leaves Custom Models` - emulates LCE's leaf culling visuals. `Fast Leaves Custom Models` is required for this to work as mods that cull the leaves may conflict with this/cause this to not work
+- +`Fast Leaves When Blocked`+`Fast Leaves Custom Models` - emulates LCE's leaf culling visuals.
+  - `Fast Leaves Custom Models` is required for this to work as mods that cull the leaves may conflict with this/cause this to not work
 - //`Display Held Item Lighting` - this was a PS4 Edition exclusive feature that lights up the viewmodel when a light source is held, which may not be preferred in some cases
 - /`Legacy Item Pickup` - the implementation of this (the variable speed of picking up items) doesn't entirely match LCE, as the item floats to where the player *used* to be, rather than where the player *is*, and may be perceived as a bug. May be changed in a future Legacy4J update.
 
