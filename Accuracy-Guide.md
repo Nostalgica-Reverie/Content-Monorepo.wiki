@@ -15,8 +15,8 @@ By default, Re-Console is configured to deliver an experience that is optimized 
 Re-Console disables Legacy4J's `Save Cache` option by default to improve performance and mod compatibility. To enable manual saving, see [Save Settings](#save-settings)
 
 ## Key
-- / - entirely optional/based on preference\
-- // - options different based on targeted version\
+- / - entirely optional/based on preference
+- // - options different based on targeted version
 - `+` - enable
 
 ## The "Legacy4J Settings" screen
