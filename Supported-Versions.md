@@ -1,5 +1,5 @@
 ## Version Support
-Re-Console is multi-loader and multi-version. Here is a guide for what versions are actively maintained.
+Re-Console is multi-version. Here is a guide for what versions are actively maintained.
 
 | Minecraft Version         | Fabric                | NeoForge           | Legacy Forge     |
 | ------------------ | ---------------------  | ------------------ | ------------------- |
