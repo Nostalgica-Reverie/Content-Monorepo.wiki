@@ -12,11 +12,11 @@ Re-Console is multi-version. Here is a guide for what versions are actively main
 | 1.21.2             | 🚫 Unavailable        | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.21.1             | ✅ Active Development | ⚠️ Deprecated       | 🚫 Unavailable      |
 | 1.21.0             | ⚠️ Deprecated         | 🚫 Unavailable      | 🚫 Unavailable      |
-| 1.20.6             | ✅ Active Development         | 🚫 Unavailable      | 🚫 Unavailable      |
+| 1.20.6             | ⚠️ Deprecated           | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.5             |  🚫 Unavailable       |  🚫 Unavailable    | 🚫 Unavailable      |
 | 1.20.4             | ✅ Active Development | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.3             |  🚫 Unavailable       |  🚫 Unavailable    | 🚫 Unavailable      |
-| 1.20.2             | ✅ Active Development        | 🚫 Unavailable      | 🚫 Unavailable      |
+| 1.20.2             | ⚠️ Deprecated          | 🚫 Unavailable      | 🚫 Unavailable      |
 | 1.20.1             | ✅ Active Development | 🚫 Unavailable      |  ⚠️ Deprecated      |
 | Before 1.20.0      | 🚫 Unavailable        | 🚫 Unavailable      |  🚫 Unavailable      |
 
